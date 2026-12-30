@@ -32,6 +32,10 @@
 
 <hr>
 
+## Where to start
+
+Explore the player features first, then follow the architecture section to locate the playback and interface layers. Release links in this guide point to the upstream project.
+
 <h2>🎵 About BeatWave</h2>
 
 <p><b>BeatWave</b> is a free, open-source music player for Android that streams from YouTube Music, built with <b>Jetpack Compose</b> on a <b>Media3</b> ExoPlayer core. The UI is a custom <b>Liquid Glass</b> design system — frosted, refractive surfaces, iOS-style bouncy scrolling, and progressive blur chrome — instead of stock Material widgets.</p>
